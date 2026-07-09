@@ -2,7 +2,7 @@
 
 > Platform Kasir Terintegrasi dengan Akuntansi Syariah, Manajemen Inventori, dan Kalkulasi Zakat Otomatis untuk Koperasi Syariah ADZ-ZIKRA
 
-**Project:** KSADZZIKRA | **Supabase ID:** tbuyexfeehejbfyhpygg | **GitHub:** yudiharyono1991-hash/martksaadzzikra
+**Project:** yudiharyono1991-ksamartadzzikra | **Supabase ID:** tbuyexfeehejbfyhpygg | **GitHub:** yudiharyono1991-hash/martksaadzzikra
 
 ---
 
